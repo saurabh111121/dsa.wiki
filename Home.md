@@ -1,3 +1,5 @@
+# DSA Wiki – Data Structures & Algorithms
+
 > **GitHub Repository:** [saurabh111121/dsa](https://github.com/saurabh111121/dsa)
 > **Language:** Java · **IDE:** VS Code
 
